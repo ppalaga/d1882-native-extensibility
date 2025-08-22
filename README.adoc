@@ -1,0 +1,1 @@
+= Reproducer for https://github.com/quarkiverse/quarkus-cxf/discussions/1882
