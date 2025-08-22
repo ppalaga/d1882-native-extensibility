@@ -10,7 +10,7 @@ import jakarta.ws.rs.Produces;
 import jakarta.ws.rs.core.MediaType;
 
 @Path("/Rest")
-@RegisterForReflection(classNames = {"com.ibm.wsdl.extensions.http.HTTPBindingImpl"})
+@RegisterForReflection(classNames = {"com.ibm.wsdl.extensions.http.HTTPBindingImpl", "com.ibm.wsdl.extensions.http.HTTPAddressImpl"})
 public class Rest {
 
     @CXFClient("consultarRestringido")

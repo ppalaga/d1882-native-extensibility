@@ -13,8 +13,8 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
         <quarkus.platform.artifact-id>quarkus-bom</quarkus.platform.artifact-id>
-        <quarkus.platform.group-id>io.quarkus</quarkus.platform.group-id><!-- com.redhat -->
-        <quarkus.platform.version>3.26.0</quarkus.platform.version><!--.redhat-00003-->
+        <quarkus.platform.group-id>com.redhat.quarkus.platform</quarkus.platform.group-id><!--  -->
+        <quarkus.platform.version>3.15.2.redhat-00003</quarkus.platform.version><!---->
         <skipITs>true</skipITs>
         <surefire-plugin.version>3.3.1</surefire-plugin.version>
     </properties>
@@ -29,9 +29,11 @@
                 <scope>import</scope>
             </dependency>
             <dependency>
-                <groupId>io.quarkiverse.cxf</groupId>
+                <groupId>${quarkus.platform.group-id}</groupId>
+                <!--<groupId>io.quarkiverse.cxf</groupId>-->
                 <artifactId>quarkus-cxf-bom</artifactId>
-                <version>3.26.1-SNAPSHOT</version>
+                <version>${quarkus.platform.version}</version>
+                <!--<version>3.15.3</version>-->
                 <type>pom</type>
                 <scope>import</scope>
             </dependency>
@@ -148,7 +150,7 @@
 -->
     </dependencies>
 
-    <!--<repositories>
+    <repositories>
         <repository>
             <releases>
                 <enabled>true</enabled>
@@ -176,7 +178,7 @@
             <id>redhat</id>
             <url>https://maven.repository.redhat.com/ga</url>
         </pluginRepository>
-    </pluginRepositories>-->
+    </pluginRepositories>
 
     <build>
         <plugins>
