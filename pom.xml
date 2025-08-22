@@ -13,9 +13,10 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
         <quarkus.platform.artifact-id>quarkus-bom</quarkus.platform.artifact-id>
-        <quarkus.platform.group-id>io.quarkus</quarkus.platform.group-id>
-        <!--<quarkus.platform.group-id>com.redhat.quarkus.platform</quarkus.platform.group-id>-->
-        <quarkus.platform.version>3.26.0</quarkus.platform.version><!---->
+        <!--<quarkus.platform.group-id>io.quarkus</quarkus.platform.group-id>-->
+        <quarkus.platform.group-id>com.redhat.quarkus.platform</quarkus.platform.group-id>
+        <!--<quarkus.platform.version>3.26.0</quarkus.platform.version>-->
+        <quarkus.platform.version>3.20.2.SP1-redhat-00003</quarkus.platform.version>
         <skipITs>true</skipITs>
         <surefire-plugin.version>3.3.1</surefire-plugin.version>
     </properties>
@@ -30,11 +31,11 @@
                 <scope>import</scope>
             </dependency>
             <dependency>
-                <!--<groupId>${quarkus.platform.group-id}</groupId>-->
-                <groupId>io.quarkiverse.cxf</groupId>
+                <groupId>${quarkus.platform.group-id}</groupId>
+                <!--<groupId>io.quarkiverse.cxf</groupId>-->
                 <artifactId>quarkus-cxf-bom</artifactId>
-                <!--<version>${quarkus.platform.version}</version>-->
-                <version>3.26.0</version>
+                <version>${quarkus.platform.version}</version>
+                <!--<version>3.26.0</version>-->
                 <type>pom</type>
                 <scope>import</scope>
             </dependency>
